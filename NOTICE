@@ -1,0 +1,2 @@
+Jarvis is a modified version of SpaceJump (https://github.com/ManiraM-1/spacejump), Apache License 2.0.
+Changes: "Jarvis" wake word (WakeWord.kt, SpaceJumpService.kt), 12-hour idle limit, app name, build workflow.
